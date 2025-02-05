@@ -5,7 +5,7 @@ With this in mind, the requirements for the PostgreSQL database can be found [he
 
 ## Recommended Server Requirements
 - PaperMC server software version 1.21-1.21.3
-- As per the PaperMC technical requirements
+- As per the [PaperMC documentation](https://docs.papermc.io/paper/getting-started) for technical requirements
   - Java Version: Java 21 (for Minecraft 1.20.x)
   - RAM/Memory: 4GB-6GB Minimum
   - CPU: Intel i5, Intel i7, Xeon, or greater depending on the plugins the server is hosting
