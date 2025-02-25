@@ -20,3 +20,6 @@ These methods are generally not touched. They simply just call the `log` method 
 
 ## Version Notifications
 These methods are used to notify of version updates or development versions in use. This is to ensure that the plugin is always up-to-date and that versions aren't accidentally being used when it isn't intended.
+
+## Why Make A Custom Class?
+A custom logging class just adds uniformity and cuts down on code quantity throughout the codebase. While using Adventure components and everything could work, having control over something like logging levels and colouring in the console just cuts down on code and assists with ease of use. 
