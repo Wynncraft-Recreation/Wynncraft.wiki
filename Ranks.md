@@ -2,7 +2,13 @@
 Ranks are used widely throughout the network and are vital part to organizing permissions and the capabilities of various players and users on the network. The main purpose of all ranks are to provide players with an easy way to both identify staff and to give players permissions based on their role on the server.
 
 ## Rank Benefits
-WIP!
+Rank benefits are the true core of ranks and their permissions. While the rank enums configure mainly the displaying of ranks and bringing everything together, rank benefits are an important part of the functionality of the role even looking beyond the chat display.
+
+### Creating A Rank Benefit
+1. Navigate to `com.iantapply.wynncraft.benefits`
+2. Create a new Java class in that folder named `<Rank Name>Benefits` that implements the class `RankBenefit`
+3. Override any base `RankBenefit` method and set the value accordingly. In the event that a method isn't overridden, the default value will just be used that is set in the `RankBenefit` class.
+4. You're set! Please move to the rank creation section to learn more about utilizing the permissions you have just set. 
 
 ## Non-Purchasable Ranks (internally - ranks)
 These are ranks that are considered to not be purchasable. This includes, but is not limited to `PLAYER`, `MODERATOR`, and `ADMINISTRATOR`.
