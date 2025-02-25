@@ -38,3 +38,14 @@ These are ranks that can be purchased from the online store. This includes but i
    - Permission: The permission that is attached to the rank. Currently it is deprecated and unused, but it is suggested to still be set.
    - Benefits: A new instance of a rank benefit object. This is where we will store the permissions and capabilities of the rank. Multiple ranks can have the same rank benefits.
 3. You're good to go! You can now set a users rank with the `setsupportrank` command by referencing the ID of the rank.
+
+## Why Choose A Class-Based Approach Versus A Configuration-Based?
+While creating the system to allow developers or users to create and manage ranks, I decided to use classes rather than configuration files. Although configurations are easier to modify over time, I like to have a solid and reliable class-based solution. Being able to create a class that anyone can learn to create even off of such a little amount of documentation is super valuable to me and reliability is always a number one priority.
+
+The rank classes and benefit classes were made with ease-of-use in mind. Being able to quickly look at a class and truly understand the goal and capabilities of it just really cement its piece in the codebase.
+
+## Why Use Incremental Rank ID's Rather Than UUID's?
+I mainly chose to use incremental ID's rather than UUID's just to give predictability. On top of this, because of the hard split between support ranks and regular ranks duplicate ID's are possible as the systems don't overlap. Additionally, UUID's are hard to reference in something like commands in comparison to regular numbered ID's so I'd rather make it easier for server administrators.
+
+## Adventure Library Components And Not Strings For Chat Displays?
+With PaperMC integrating the Adventure library into their API so heavily, I chose to use the Adventure library components instead of just regular strings with possibly regular Minecraft colour coding. This implementation allows users to use custom fonts for their Unicode characters, word styling, and use of Adventure library colouring (eg. gradients, animated text, etc). All in all, the Adventure library is a huge part of the codebase and keeping it uniform and in line with our target capabilities it's an excellent decision that will stick for as long as the lifetime of the Adventure project.
