@@ -6,6 +6,9 @@ This wiki is targeted towards both experienced developers and server administrat
 
 Please see the installation guide for more information on using this plugin on your server.
 
+## Why Did I Start This Project?
+I started this project because I want it to be a learning opportunity. Being able to make a project that is so large and a big feat is the perfect way to challenge myself, allow others to learn from, and to even learn from myself. If I'm able to build on top of the project so much that I continue to grow and learn more and more, it will help miles in the long run. Additionally, allowing myself to create a project that's open-source and has documentation is just so important to me and I want others to learn from what I've done.
+
 ## Contributing
 Want to make an update to the wiki? Feel free to make revisions and changes as you wish! For more information on contributing to this repository, please see the [contributing information](https://github.com/IanTapply22/Wynncraft?tab=readme-ov-file#contributing) in the repositories README.
 
