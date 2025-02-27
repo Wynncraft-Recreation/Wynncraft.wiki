@@ -1,4 +1,4 @@
-## Welcome to the Wynncraft open-source plugin wiki! 
+## Welcome To The Wynncraft Open-Source Plugin Wiki! 
 This will host information regarding both the API and the core plugin that is contained within this repository.
 
 ## Getting Started
